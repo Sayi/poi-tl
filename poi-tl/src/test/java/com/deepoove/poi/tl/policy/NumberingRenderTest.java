@@ -30,16 +30,16 @@ public class NumberingRenderTest {
         // 1. 2. 3.
         datas.put("number123", getDataList(NumberingFormat.DECIMAL));
         // 1) 2) 3)
-        datas.put("number123_kuohao", getDataList(NumberingFormat.DECIMAL));
+        datas.put("number123_kuohao", getDataList(NumberingFormat.DECIMAL_PARENTHESES));
         // bullet
         datas.put("bullet", getDataList(NumberingFormat.BULLET));
-        // A B C
+        // A. B. C.
         datas.put("ABC", getDataList(NumberingFormat.UPPER_LETTER));
-        // a b c
+        // a. b. c.
         datas.put("abc", getDataList(NumberingFormat.LOWER_LETTER));
-        // ⅰ ⅱ ⅲ
+        // i. ii. iii.
         datas.put("iiiiii", getDataList(NumberingFormat.LOWER_ROMAN));
-        // Ⅰ Ⅱ Ⅲ
+        // I. II. III.
         datas.put("IIIII", getDataList(NumberingFormat.UPPER_ROMAN));
         // (one) (two) (three)
         datas.put("custom_number", getDataList(new NumberingFormat(NumFormat.CARDINAL_TEXT, "(%1)")));

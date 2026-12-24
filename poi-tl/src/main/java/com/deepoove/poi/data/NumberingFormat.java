@@ -21,18 +21,40 @@ import java.text.MessageFormat;
 import com.deepoove.poi.xwpf.NumFormat;
 
 /**
+ * Specifies the marker displayed next to each item in a Word list.
+ * This example labels the two items {@code 1)} and {@code 2)}.
+ * <pre>{@code
+ * Numberings.of(NumberingFormat.DECIMAL_PARENTHESES)
+ *         .addItem("First")
+ *         .addItem("Second")
+ *         .create();
+ * }</pre>
+ *
  * @author Sayi
  */
 public class NumberingFormat implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
+    /** Bullets, such as {@code ● ● ●} */
     public static final NumberingFormat BULLET = new NumberingFormat(NumFormat.BULLET, "●");
+
+    /** Decimal numbers, such as {@code 1. 2. 3.} */
     public static final NumberingFormat DECIMAL;
+
+    /** Decimal numbers with a closing parenthesis, such as {@code 1) 2) 3)} */
     public static final NumberingFormat DECIMAL_PARENTHESES;
+
+    /** Lowercase letters, such as {@code a. b. c.} */
     public static final NumberingFormat LOWER_LETTER;
+
+    /** Lowercase Roman numerals, such as {@code i. ii. iii.} */
     public static final NumberingFormat LOWER_ROMAN;
+
+    /** Uppercase letters, such as {@code A. B. C.} */
     public static final NumberingFormat UPPER_LETTER;
+
+    /** Uppercase Roman numerals, such as {@code I. II. III.} */
     public static final NumberingFormat UPPER_ROMAN;
 
     /**
@@ -49,7 +71,7 @@ public class NumberingFormat implements Serializable {
      */
     public static final Builder LOWER_LETTER_BUILDER;
     /**
-     * i ⅱ ⅲ
+     * i. ii. iii.
      */
     public static final Builder LOWER_ROMAN_BUILDER;
     /**
@@ -57,7 +79,7 @@ public class NumberingFormat implements Serializable {
      */
     public static final Builder UPPER_LETTER_BUILDER;
     /**
-     * Ⅰ Ⅱ Ⅲ
+     * I. II. III.
      */
     public static final Builder UPPER_ROMAN_BUILDER;
 
